@@ -1,7 +1,10 @@
-#R code for principal component analysis
+# R code for principal component analysis
+# quando calcoliamo la varianza lavoriamo su uno dei livelli che abbiamo a disposizione: quale scegliere?
+# un metodo più oggettivo è l'analisi multivariata: vari tipi, la più usata in telerilevamento è la PCA
 
 library(terra)
 library(imageRy)
+
 
 im.list()
 
