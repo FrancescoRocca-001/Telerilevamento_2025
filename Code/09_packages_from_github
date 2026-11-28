@@ -1,13 +1,14 @@
-#installing packages from github
+# Installing packages from github
+# https://cran.r-project.org/web/packages/colorBlindness/vignettes/colorBlindness.html
 
-#from github:
-#install.packages("devtools")
-library(devtools)    #or remotes
+# from github:
+#install.packages("devtools")       #or remotes (fa la stessa cosa)
+library(devtools)
 install_github("ducciorocchini/cblindplot")
 library(cblindplot)
 install_github("clauswilke/colorblindr")
 library(colorblindr)
 
-#from CRAN:
+# from CRAN:
 install.packages("colorblindcheck")
 library(colorblindcheck)
