@@ -132,24 +132,15 @@ p4=im.ggplot(sd5_agg5)
 p1+p2+p3+p4
 
 
-
-
-ARRIVATO QUI
-
-
-
-
-
 # variance
 dev.off()
 var3=sd3^2
-plot(var3)
+plot(var3)       #elevando al quadrato, valorizza al massimo gli estremi ma perde la parte intermedia: non è molto usata
 
 im.multiframe(1,2)
 plot(sd3)
 plot(var3)
 
-sd5=focal(nir, w=c(5,5), fun="sd")
 var5=sd5^2
 plot(sd5)
 plot(var5)
