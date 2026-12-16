@@ -1,0 +1,198 @@
+\documentclass[12pt]{article}     % tra parentesi quadre è una modifica della struttura, in più rispetto agli argomenti normali di una funzione (in questo caso dimensione testo)
+\usepackage{graphicx}     % Required for inserting images
+\usepackage{hyperref}     % per creare hyperlinks (quadrati rossi nel pdf)
+\usepackage{natbib}     % per fare la bibliografia
+\usepackage{lineno}     % inserire i numeri di riga
+\usepackage{float}     % tenere le immagini nella posizioni in cui sono inserite
+
+
+
+\linenumbers     % numeri di riga
+
+\title{Il mio primo documento con LaTeX}
+\author{Francesco Rocca}
+\date{Dicembre 2026}     % scritta a mano
+% se non c'è la funzione \date, LaTeX di base prende la data dal computer (così ogni volta che ricompilo si aggiorna)
+
+\begin{document}     % funzione per far iniziare qualcosa
+
+\maketitle     % inserisce il titolo nel documento
+
+\tableofcontents     % inserisce un sommario con hyperlinks
+
+
+
+\section{Introduction} \label{sec:intro}     % per poter citare le sezioni
+Nera falce, Regina del pianto
+Re degli Unni, Flagello di dio
+dice Lui: non è il mio momento
+Lei risponde: si fa a modo mio
+Voleranno un aquila e un falco
+lotteranno all'alba per noi
+si vedrà chi vola più in alto
+se il mio falco vince ti avrò
+All'orizzonte fuochi di guerra
+Lei dice: amico dimmi di te
+cosa ti manca ormai sulla terra
+perchè non vuoi venire con me?
+Posso portarti via nel tempo
+verso altri mondi che non sai
+strappa il mantello che mi cancella
+io sono bella, la compagna per te
+Lui dice: Donna nelle tue ombre
+nel tuo castello oro non c'è
+io ti conosco quasi da sempre
+e non c'è sangue dentro di te
+non voglio entrare alla tua corte
+nel tuo giardino degli eroi
+decideranno l'aquila e il falco
+tu puoi falciarmi, ma non ti amerò mai!
+Stan volando l'aquila e il falco
+via nel vento sempre più su
+vola in alto, vola più in alto
+fianco a fianco sempre di più.
+
+% la riga bianca crea un nuovo paragrafo, con indentazione automatica (si può annullare con \noindent)
+\smallskip     % aggiunge un piccolo spazio tra paragrafi
+
+Stanno tornando l'aquila e il falco
+e nessun vento li separò
+come fratelli volano accanto
+e la prima stella brilla da un po'
+La Donna dice sorridendo:
+nessuno ha vinto tra di noi
+ma le promesse, io le mantengo
+prendi altro tempo, tanto sai che ti avrò
+Lui dice: Donna, Luna e Serpente
+non cresce erba dietro di me
+ma sono il Padre della mia gente
+ho il cuore rosso e il sesso di un Re
+non voglio perdermi in battaglia
+nè per veleno o carestia
+ma fra le braccia e vino di donna
+l'ultima donna e morire per lei
+
+\subsection{Study area}
+
+Vola in alto, vola più in alto
+dalla steppa ai ghiacci del Nord
+vola in alto, vola più in alto
+presto o tardi ti rivedrò
+Vola in alto, vola più in alto
+ogni donna al mondo tu avrai
+tanto in fondo all'ultimo assalto
+è con me che tu te ne andrai.
+
+
+
+\section{Methods}
+
+In this paper we relied on Equation \ref{eq:newton}:     % fa riferimento all'equazione con tale etichetta e scrive il suo numero
+
+\begin{equation}     % la numerazione delle funzioni è automatica
+F = G \times \frac {m_1 \times m_2}{d^2}     % https://en.wikibooks.org/wiki/LaTeX/Mathematics
+\label{eq:newton}     % crea un'etichetta associata all'equazione, a cui fare riferimento anzichè al numero di equazione
+\end{equation}
+
+\bigskip
+\noindent
+The equation has then been changed to Equation \ref{eq:new_ton}:
+
+\begin{equation}
+F = \sqrt{ \sum_{i=1}^n G \times \frac{ \sqrt{m_1 \times \sqrt{m_2}}}{ d^{\sqrt[3]{2}}}}
+\label{eq:new_ton}
+\end{equation}
+
+\bigskip
+\noindent
+All of this according to what we said in section \ref{sec:intro}
+
+
+
+\section{Results}
+
+The final output of the analysis is shown in Figure \ref{fig:grasshopper}.
+
+% tre puntini in alto -> insert figure =
+\begin{figure}[H]     % [H] è dal pacchetto float
+    \centering     % centrare testo o figure
+    \includegraphics[width=1\linewidth]{cavalletta.png}     % parte che inserisce la figura, tra quadre è definita la dimensione (\linewidth riporta la larghezza del testo, il numero prima la moltiplica)
+    \caption{Mannaggia a ste cavallette di merda del demonio}
+    \label{fig:grasshopper}
+\end{figure}
+
+\bigskip
+\noindent
+Then, we found a linear trend (Figure \ref{fig:gufo}).
+
+% senza usare i tre puntini, le immagini si importano in alto a sinistra
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{owl.png}
+    \caption{Hoot hoot}
+    \label{fig:gufo}
+\end{figure}
+
+
+
+\section{Discussion}
+
+SOS, she's in disguise
+SOS, she's in disguise
+There's a she-wolf in disguise
+Comin' out, comin' out, comin' out
+A domesticated girl, that's all you ask of me
+Darlin', it is no joke, this is lycanthropy
+The moon's awake now, with eyes wide open
+My body's cravin', so feed the hungry
+I've been devotin' myself to you
+Monday to Monday and Friday to Friday
+Not gettin' enough retribution
+Or decent incentives to keep me at it
+I'm startin' to feel just a little abused
+Like a coffee machine in an office (uh)
+So I'm gonna go somewhere cozy
+To get me a lover and tell you all about it
+There's a she-wolf in the closet
+Open up and set it free (ah-ooh)
+There's a she-wolf in your closet
+Let it out so it can breathe
+\cite{repetto}
+
+Sittin' across a bar, starin' right at her prey
+It's goin' well so far, she's gonna get her way
+Nocturnal creatures are not so prudent
+The moon's my teacher, and I'm her student
+To locate the single men, I got on me a special radar
+And the fire department hotline in case I get in trouble later
+Not lookin' for cute little divos or rich city guys I just want to enjoy (uh)
+By havin' a very good time and behave very bad in the arms of a boy
+There's a she-wolf in the closet
+Open up and set it free (ah-ooh)
+There's a she-wolf in your closet
+Let it out so it can breathe
+\citet{repetto}
+
+SOS, she's in disguise
+SOS, she's in disguise
+There's a she-wolf in disguise
+Comin' out, comin' out, comin' out
+SOS, she's in disguise
+SOS, she's in disguise
+There's a she-wolf in disguise
+Comin' out, comin' out, comin' out
+There's a she-wolf in your closet
+Let it out so it can breathe. 
+\citep{repetto}
+
+
+
+\begin{thebibliography}{999}     % creare lista bibliografica, con numero di item
+\bibitem[Repetto et al., 2026]{repetto}     % tra quadre quello che appare nel testo, tra graffe la label
+Repetto, E., Soldovieri, N., Rocca, F., Hilpold, A., \& Guariento, E. (2026). New species for the orthopteran fauna of South Tyrol (Prov. Bolzano, Italy): Poecilimon ornatus (Schmidt, 1850) and new observation of Bicolorana bicolor (Philippi, 1830) (Insecta, Orthoptera). Zenodo. https://doi.org/10.5281/zenodo.23688501
+% a volte quando c'è "&" va messo come funzione se no si rompe
+\end{thebibliography}
+
+
+
+\end{document}     % per ogni begin, se non c'è si rompe tutto
