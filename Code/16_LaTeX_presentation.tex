@@ -1,1 +1,96 @@
+\documentclass{beamer}     % presentazione
+\usepackage{graphicx}     % Required for inserting images
 
+\title{La mia prima presentazione in LaTeX}
+\author{Francesco Rocca}
+\date{December 2026}
+
+
+
+% matrice strutture possibili x colori possibili: https://mpetroff.net/files/beamer-theme-matrix/
+\usetheme{AnnArbor}
+\usecolortheme{beaver}
+
+\begin{document}
+
+\maketitle
+
+% all'inizio di ogni sezione crea una nuova slide ("Outline"), prende la table of contents e inserisce la sezione in cui siamo
+\AtBeginSection[] 
+{
+\begin{frame}{Outline}
+\tableofcontents[currentsection]
+\end{frame}
+}
+
+
+
+\section{Introduction}
+
+\begin{frame}{My first slide}     % inserire una slide
+    This is my first slide in LaTeX
+\end{frame}
+
+\begin{frame}{My second slide}
+    This is my second slide in LaTeX, and I can make use of items (elenchi puntati)
+    \begin{itemize}
+        \item telerilevamento
+        \pause \item geologia     % \pause fa comparire dopo questo item
+        \pause \item cazzi e mazzi
+        \item geografia
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Just a slide}
+    Ciao, sono una \textbf{slide}!     % grassetto
+\end{frame}
+
+
+
+\section{Methods}
+
+\begin{frame}{The formula}
+    In this study we made use of the following equation:
+    \begin{equation}
+        W_e = \int_1^2 VTP
+    \end{equation}
+    \bigskip
+    This equation has been gathered from:
+    \url{https://www.inaturalist.org/home}
+\end{frame}
+
+\begin{frame}{Secret link!}
+    Ciao, sono una \href{https://www.inaturalist.org/home}{slide}!     % parola cliccabile
+\end{frame}
+
+
+
+\section{Results}
+
+\begin{frame}{Output}
+     \begin{figure}
+         \centering
+         \includegraphics[width=0.5\linewidth]{cavalletta.png}
+     \end{figure}
+\end{frame}
+
+\begin{frame}{Outputs}
+     \begin{figure}
+         \centering
+         \includegraphics[width=0.4\linewidth]{cavalletta.png}
+         \includegraphics[width=0.2\linewidth]{cavalletta.png}
+     \end{figure}
+\end{frame}
+
+\begin{frame}{Outputss}
+     \begin{figure}
+         \centering
+         \includegraphics[width=0.2\linewidth]{cavalletta.png} \\     % andare a capo
+         \includegraphics[width=0.2\linewidth]{cavalletta.png}
+         \pause \includegraphics[width=0.2\linewidth]{cavalletta.png}
+     \end{figure}
+\end{frame}
+
+
+
+\end{document}
